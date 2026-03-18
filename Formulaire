@@ -1,0 +1,102 @@
+<!--
+Nom:Rosba
+17/03/2026
+version:01
+But du programme: Permet de faire des formulaires
+version 01    
+-->
+
+<!--Déclaration du langage pour les navigateurs-->
+<!Doctype html>
+<html>
+    <head>
+        <Title>
+            Formulaire en ligne
+        </Title>
+          <meta charset="utf-8">
+         <link rel="icon" sizes="15x15" href="Image/Barro.ico">
+    </head>
+    <body>
+        <form>
+        <center>
+        <span style="background-color:rgb(8, 255, 8); text-align:center;">
+            Formulaire de Contact chez data-Tran
+        </span> <br> <br>
+           <a href="https://www.linkedin.com/feed/" target="_blank">
+        <img src="Images/Gmail.jpg" width="120">
+        </a>
+        </center>
+        <table>
+                 <tr>
+                        <td>Prénom:</td>
+                        <td><input type="text" name="Prenom"></td>
+                </tr>
+
+                <tr>
+                        <td>Nom:</td>
+                        <td><input type="text" name="Nom"></td>
+                    </tr>
+
+                <tr>
+                        <td>Date de Naissance :</td>
+                        <td><input type="date" id="date_Naissance" name="date_Naissance"></td>
+                    </tr>
+                <tr>
+                        <td>Genre: </td>
+                        <td>Homme: <input type="radio" name="Sexe" value="m"></td>
+                         <td>Femme: <input type="radio" name="Sexe" value="f"></td> <br><br>
+                    </tr>
+                <tr>
+                    <td>Émail :</td>
+                    <td><input type="text" name="Email"></td>
+                </tr>
+                
+                <tr>
+                    <td>Message :</td>
+                    <td><textarea cols="50" name="Message">Entrez vos commentaires</textarea>
+                    <input type="reset" value="Effacer"/> 
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>S'abonner a la newlestter :</td>
+                     <td><input type="checkbox" name="newsletter"></td>
+                </tr>
+
+                <tr>
+                    <td>Téléphone :</td>
+                    <td><input type="text" name="Telephone"></td>
+                </tr>
+                <tr>
+                    <td>Votre pays :</td>
+                    <td>
+                        <select name="pays">
+                            <option value="canada">Canada</option>
+                            <option value="Etats-Unis">État-Unis</option>
+                            <option value="Mexique">Mexique</option>
+                            <option value="France">France</option>
+                        </select>
+                    </td>
+                </tr>
+                 <tr>
+                    <td>Telecharger votre certificat de date naissance :</td>
+                    <td><input type="file" name="fichier"></td>
+                </tr>
+                <tr>
+                    <td>
+                    <fieldset style="width:500px;">
+                    <legend>Conditions Générales</legend>
+                    <input type="checkbox" name="conditions"> J'accepte les conditions générales.
+                </fieldset>
+                    </td>
+                    </tr>
+                    <br>
+                <tr>
+                    <td><input type="submit" value="Envoyer"></td>
+
+                </tr>
+        </table>
+      
+    </body>
+    </form>
+</html>
